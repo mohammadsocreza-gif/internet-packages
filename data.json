@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-18T08:41:54.604Z",
-  "totalPackages": 121,
+  "lastUpdated": "2026-12-19T08:26:36.487Z",
+  "totalPackages": 114,
   "packages": [
     {
       "operator": "ایرانسل",
@@ -443,14 +443,6 @@
       "source": "ایرانسل همراه"
     },
     {
-      "operator": "همراه اول",
-      "type": "دائمی",
-      "volume": 4,
-      "days": 30,
-      "price": 42470,
-      "source": "همراه اول"
-    },
-    {
       "operator": "ایرانسل",
       "type": "همراه",
       "volume": 4,
@@ -499,14 +491,6 @@
       "source": "ایرانسل همراه"
     },
     {
-      "operator": "همراه اول",
-      "type": "دائمی",
-      "volume": 2,
-      "days": 30,
-      "price": 22300,
-      "source": "همراه اول"
-    },
-    {
       "operator": "شاتل موبایل",
       "type": "همراه",
       "volume": 10,
@@ -521,14 +505,6 @@
       "days": 3,
       "price": 29200,
       "source": "ایرانسل همراه"
-    },
-    {
-      "operator": "همراه اول",
-      "type": "دائمی",
-      "volume": 2.5,
-      "days": 30,
-      "price": 29200,
-      "source": "همراه اول"
     },
     {
       "operator": "ایرانسل",
@@ -603,14 +579,6 @@
       "source": "ایرانسل همراه"
     },
     {
-      "operator": "همراه اول",
-      "type": "دائمی",
-      "volume": 2.5,
-      "days": 30,
-      "price": 34520,
-      "source": "همراه اول"
-    },
-    {
       "operator": "ایرانسل",
       "type": "همراه",
       "volume": 4,
@@ -659,14 +627,6 @@
       "source": "ایرانسل همراه"
     },
     {
-      "operator": "همراه اول",
-      "type": "دائمی",
-      "volume": 1.5,
-      "days": 30,
-      "price": 23890,
-      "source": "همراه اول"
-    },
-    {
       "operator": "شاتل موبایل",
       "type": "همراه",
       "volume": 2,
@@ -707,14 +667,6 @@
       "source": "ایرانسل همراه"
     },
     {
-      "operator": "همراه اول",
-      "type": "دائمی",
-      "volume": 1,
-      "days": 30,
-      "price": 16980,
-      "source": "همراه اول"
-    },
-    {
       "operator": "ایرانسل",
       "type": "همراه",
       "volume": 4,
@@ -753,14 +705,6 @@
       "days": 7,
       "price": 28930,
       "source": "ایرانسل همراه"
-    },
-    {
-      "operator": "همراه اول",
-      "type": "دائمی",
-      "volume": 1.5,
-      "days": 30,
-      "price": 28930,
-      "source": "همراه اول"
     },
     {
       "operator": "ایرانسل",
