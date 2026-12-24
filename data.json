@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-23T09:00:58.797Z",
-  "totalPackages": 55,
+  "lastUpdated": "2026-12-24T09:13:38.009Z",
+  "totalPackages": 74,
   "packages": [
     {
       "operator": "ایرانسل",
@@ -67,6 +67,14 @@
       "source": "ایرانسل همراه"
     },
     {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 20,
+      "days": 30,
+      "price": 43900,
+      "source": "شاتل موبایل"
+    },
+    {
       "operator": "ایرانسل",
       "type": "همراه",
       "volume": 6,
@@ -83,6 +91,14 @@
       "source": "ایرانسل همراه"
     },
     {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 30,
+      "days": 90,
+      "price": 93200,
+      "source": "شاتل موبایل"
+    },
+    {
       "operator": "ایرانسل",
       "type": "TD-LTE",
       "volume": 100,
@@ -97,6 +113,14 @@
       "days": 30,
       "price": 265630,
       "source": "ایرانسل TD-LTE"
+    },
+    {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 30,
+      "days": 90,
+      "price": 104100,
+      "source": "شاتل موبایل"
     },
     {
       "operator": "ایرانسل",
@@ -137,6 +161,14 @@
       "days": 30,
       "price": 362760,
       "source": "ایرانسل TD-LTE"
+    },
+    {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 40,
+      "days": 90,
+      "price": 163800,
+      "source": "شاتل موبایل"
     },
     {
       "operator": "ایرانسل",
@@ -211,12 +243,36 @@
       "source": "ایرانسل TD-LTE"
     },
     {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 50,
+      "days": 30,
+      "price": 317000,
+      "source": "شاتل موبایل"
+    },
+    {
       "operator": "ایرانسل",
       "type": "TD-LTE",
       "volume": 15,
       "days": 30,
       "price": 109030,
       "source": "ایرانسل TD-LTE"
+    },
+    {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 5,
+      "days": 7,
+      "price": 41000,
+      "source": "شاتل موبایل"
+    },
+    {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 60,
+      "days": 90,
+      "price": 493000,
+      "source": "شاتل موبایل"
     },
     {
       "operator": "ایرانسل",
@@ -243,6 +299,14 @@
       "source": "ایرانسل TD-LTE"
     },
     {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 20,
+      "days": 30,
+      "price": 211000,
+      "source": "شاتل موبایل"
+    },
+    {
       "operator": "ایرانسل",
       "type": "همراه",
       "volume": 100,
@@ -257,6 +321,14 @@
       "days": 7,
       "price": 42610,
       "source": "ایرانسل همراه"
+    },
+    {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 3,
+      "days": 30,
+      "price": 32100,
+      "source": "شاتل موبایل"
     },
     {
       "operator": "ایرانسل",
@@ -297,6 +369,14 @@
       "days": 30,
       "price": 27250,
       "source": "ایرانسل همراه"
+    },
+    {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 10,
+      "days": 30,
+      "price": 116000,
+      "source": "شاتل موبایل"
     },
     {
       "operator": "ایرانسل",
@@ -347,6 +427,14 @@
       "source": "ایرانسل همراه"
     },
     {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 5,
+      "days": 30,
+      "price": 68000,
+      "source": "شاتل موبایل"
+    },
+    {
       "operator": "ایرانسل",
       "type": "همراه",
       "volume": 2.5,
@@ -395,12 +483,28 @@
       "source": "ایرانسل همراه"
     },
     {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 50,
+      "days": 30,
+      "price": 845000,
+      "source": "شاتل موبایل"
+    },
+    {
       "operator": "ایرانسل",
       "type": "همراه",
       "volume": 4,
       "days": 30,
       "price": 68600,
       "source": "ایرانسل همراه"
+    },
+    {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 4,
+      "days": 30,
+      "price": 70400,
+      "source": "شاتل موبایل"
     },
     {
       "operator": "ایرانسل",
@@ -435,12 +539,60 @@
       "source": "ایرانسل همراه"
     },
     {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 28,
+      "days": 30,
+      "price": 775000,
+      "source": "شاتل موبایل"
+    },
+    {
       "operator": "ایرانسل",
       "type": "همراه",
       "volume": 1,
       "days": 30,
       "price": 27870,
       "source": "ایرانسل همراه"
+    },
+    {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 12,
+      "days": 90,
+      "price": 337000,
+      "source": "شاتل موبایل"
+    },
+    {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 10,
+      "days": 30,
+      "price": 309000,
+      "source": "شاتل موبایل"
+    },
+    {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 30,
+      "days": 30,
+      "price": 960000,
+      "source": "شاتل موبایل"
+    },
+    {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 1,
+      "days": 30,
+      "price": 32500,
+      "source": "شاتل موبایل"
+    },
+    {
+      "operator": "شاتل موبایل",
+      "type": "همراه",
+      "volume": 4,
+      "days": 30,
+      "price": 195000,
+      "source": "شاتل موبایل"
     }
   ],
   "scrapeStatus": "موفقیت‌آمیز (فقط داده‌های زنده)"
